@@ -1,0 +1,10 @@
+*.exe
+*.bin
+*.pdb
+*.log
+*.user
+.vs/
+.vscode/
+bin/
+obj/
+stats.txt
