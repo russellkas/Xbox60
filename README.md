@@ -77,3 +77,7 @@ These readings exclude controller input, console rendering, time before the sour
 | Launcher and keyboard controls | [App.cs](App.cs) |
 
 This is an independent experimental player. It includes no games, console software or capture drivers.
+
+## License
+
+Xbox60 is available under the [MIT License](LICENSE), including the source and executable for [v3.2.0](https://github.com/russellkas/Xbox60/releases/tag/v3.2.0). You can modify, share and sell your own builds. Keep the copyright and permission notice with copies or substantial portions of the software.
