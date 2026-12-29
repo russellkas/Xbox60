@@ -1,5 +1,9 @@
 # Xbox60
 
+[**Download Xbox60 3.2 for Windows x64**](https://github.com/russellkas/Xbox60/releases/download/v3.2.0/Xbox60-3.2-EN.exe) · [Release notes and SHA-256](https://github.com/russellkas/Xbox60/releases/tag/v3.2.0) · [Report a playback issue](https://github.com/russellkas/Xbox60/issues/new?template=playback.md)
+
+The executable is unsigned. You can also [build it from source](#build).
+
 **Watch an Xbox capture feed on a Windows PC and compare original frames with real-time motion interpolation.** Xbox60 targets a 60 Hz display when the game produces about 30 distinct frames per second. It runs locally on the PC. Your controller stays connected to the console.
 
 **3.2 · Experimental · Windows x64 · Direct3D 11 · C# and HLSL**
@@ -8,7 +12,7 @@ The biggest trade-off is latency. The default USB timing mode schedules video tw
 
 ## Try it
 
-1. [Build the player](#build) and launch `Xbox60.exe`. Select **Motion test** to check rendering without a console or a capture card.
+1. Launch `Xbox60-3.2-EN.exe` or your local build. Select **Motion test** to check rendering without a console or a capture card.
 2. Connect the console's HDMI output to your capture card and plug the card into the PC. Choose one path below.
 3. Start with **30 → 60 FPS** and **720p**. Pan slowly across a fence or a lamppost. Switch to **Original** with **M** and repeat the same pan.
 4. Press **H** for statistics. **Esc** returns to the launcher.
